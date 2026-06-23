@@ -1,4 +1,7 @@
-# cj-app
+﻿# react-docker-test-64q
+
+> Originally: **test-64-q-8183aac318c04495b8a02d60c8edeb06--react-16.9-npm-in-docker**
+
 React SPA
 
 IMPORTANT NOTES (In case Backend Service API Integration is required):
@@ -23,3 +26,4 @@ PROJECT BUILD STEPS (Make sure that your project is getting built successfully):
             - npm install
             - npm run build
     3. Please make sure that your project is built successfully.
+
